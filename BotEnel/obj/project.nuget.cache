@@ -1,0 +1,14 @@
+{
+  "version": 2,
+  "dgSpecHash": "QX8M23brO1A=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\julia\\source\\repos\\BotEnel\\BotEnel\\BotEnel.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\julia\\.nuget\\packages\\dotnetseleniumextras.waithelpers\\3.11.0\\dotnetseleniumextras.waithelpers.3.11.0.nupkg.sha512",
+    "C:\\Users\\julia\\.nuget\\packages\\selenium.support\\4.39.0\\selenium.support.4.39.0.nupkg.sha512",
+    "C:\\Users\\julia\\.nuget\\packages\\selenium.webdriver\\4.39.0\\selenium.webdriver.4.39.0.nupkg.sha512",
+    "C:\\Users\\julia\\.nuget\\packages\\selenium.webdriver.chromedriver\\144.0.7559.3100\\selenium.webdriver.chromedriver.144.0.7559.3100.nupkg.sha512",
+    "C:\\Users\\julia\\.nuget\\packages\\selenium.webdriver.microsoftdriver\\17.17134.0\\selenium.webdriver.microsoftdriver.17.17134.0.nupkg.sha512"
+  ],
+  "logs": []
+}
